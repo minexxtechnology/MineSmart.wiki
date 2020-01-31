@@ -8,4 +8,6 @@ MineSmart uses blockchain, IoT and digital payments to bring trust, transparency
 
 # The problem we are resolving
 
-MineSmart platform meets the increasing need from consumers and regulators to prove that minerals are sourced responsibly and that efforts are made to improve the situation for miners.
+MineSmart platform is developped by Minexx a UK based company with the goal to meet the increasing need from consumers and regulators to prove that minerals are sourced responsibly and that efforts are made to improve the situation for miners.
+
+![Minexx vision](https://secureservercdn.net/166.62.112.199/f87.4ef.myftpupload.com/wp-content/uploads/2019/05/Vision.png)
