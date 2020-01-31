@@ -16,6 +16,19 @@ Below are the links to the steps of the on-boarding process (**n.b. As per the '
 [Set up of safety equipment tracking for all miners](https://workdrive.zoho.eu/file/3liw1837338385a114046abb6d025c8a08b40)
 
 
+# Production 
+
+
+# Purchase of minerals
+
+
+# Transport
+
+
+# Export
+
+
+# International Trade
 
 
 
