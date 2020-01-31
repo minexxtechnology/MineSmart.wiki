@@ -1,9 +1,9 @@
 # On-boarding of a new mine
 
-The on-boarding process of a new mine involve careful KYC (Know Your Customer) and due diligence processes before any transaction can take place in order to comply withe local and international regulations.
+The on-boarding process of a new mine involves KYC (Know Your Customer) and due diligence processes before any transaction can take place, in order to comply withe local and international regulations.
 MineSmart embeds a CRM component  where the KYC related documentation is stored.
 
-Below are the links to the steps of the on-boarding process (**n.b.As per platform set up only Minexx collaborators can view**).
+Below are the links to the steps of the on-boarding process (**n.b. As per the 'CRM Workdrive' platform set up only Minexx collaborators can view the files below**).
 
 [Opportunity Identification](https://workdrive.zoho.eu/file/3liw18180fd049f4543c3a5e39c6b01a4e0d9)
 
