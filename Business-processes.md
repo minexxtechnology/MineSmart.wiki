@@ -1,0 +1,1 @@
+# On-boarding of a new mine
