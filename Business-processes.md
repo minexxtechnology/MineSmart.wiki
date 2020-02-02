@@ -25,7 +25,7 @@ Our MineSmart app is used by mine managers to record all production phases, to i
 
 [Production high level process](https://tdrv.eu/N84m6s)
 
-[Main identification data points] (https://tdrv.eu/z5eOAX)
+[Main identification data points](https://tdrv.eu/z5eOAX)
 
 # Purchase of minerals
 
