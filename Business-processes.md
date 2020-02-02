@@ -27,14 +27,17 @@ Our MineSmart app is used by mine managers to record all production phases, to i
 
 [Main identification data points](https://tdrv.eu/z5eOAX)
 
-# Blockchain stamp creation
-
-
 # Purchase of minerals
 
-The purchase of minerals phase relates to the payments processing towards to the participants to the production chain.
+The purchase of minerals phase relates to the payments processed towards to the participants to the production chain.
 
 [MineSmart payment suite](https://tdrv.eu/X3I7du)
+
+# Blockchain stamp creation
+
+At each step of the minerals value chain a blockchain certificate is created to allows the tracing of every batch of minerals, mine sites, miners, payments and documentation related to it. This is achieved through the integration of MineSmart with Marco, an enterprise-grade suite of blockchain applications and middleware solutions.
+
+Please refer to the <Code> section of this repository for more information regarding the API integration logic.
 
 # Transport
 
