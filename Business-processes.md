@@ -25,11 +25,9 @@ Our MineSmart app is used by mine managers to record all production phases, to i
 
 [Production high level process](https://tdrv.eu/N84m6s)
 
-Business rules
-
-
 # Purchase of minerals
 
+The purchase of minerals phase relates to the payments processing towards to the participants to the production chain.
 
 # Transport
 
