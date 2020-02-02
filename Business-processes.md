@@ -31,6 +31,7 @@ Our MineSmart app is used by mine managers to record all production phases, to i
 
 The purchase of minerals phase relates to the payments processing towards to the participants to the production chain.
 
+[MineSmart payment suite](https://tdrv.eu/X3I7du)
 
 # Transport
 
