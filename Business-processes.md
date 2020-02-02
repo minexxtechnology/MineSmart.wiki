@@ -18,8 +18,10 @@ Below are the links to the steps of the on-boarding process (**n.b. As per the '
 
 # Production 
 
-The production phase is where the digging, the washing, the filtering, drying and crushing of raw minerals takes place. At each step of the process, the minerals are subjected to a system of geo-localisation and electronic identification. Each minerals' bag has a barcode tag attached to it which is mapped with the minerals and miners identifiers. This electronic geographic tracking of minerals and miners/diggers identifiers allows the avoidance of minerals located in conflict zones and compliance towards child labor regulations.
-Our MineSmart app records all production phases, identifiers minerals specifications thanks to the 1D code technology embedded in the app.  
+The production phase is where the digging, the washing, the filtering, drying, crushing and grading of raw minerals takes place. At each step of the process, the minerals are subjected to a system of geo-localisation and electronic identification. Each minerals' bag has a barcode tag attached to it which is mapped with the minerals and miners identifiers. This electronic geographic tracking of minerals and miners/diggers identifiers allows the avoidance of minerals located in conflict zones and compliance towards child labor regulations.
+Our MineSmart app is used by mine managers to record all production phases, to identify minerals specifications thanks to the 1D code technology embedded in the app.  
+
+[User roles overview](https://tdrv.eu/T7Bcp2)
 
 Business rules
 
