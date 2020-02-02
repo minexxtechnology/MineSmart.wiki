@@ -23,6 +23,8 @@ Our MineSmart app is used by mine managers to record all production phases, to i
 
 [User roles overview](https://tdrv.eu/T7Bcp2)
 
+[Production high level process](https://tdrv.eu/N84m6s)
+
 Business rules
 
 
