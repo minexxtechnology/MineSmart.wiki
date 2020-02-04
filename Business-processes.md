@@ -1,7 +1,7 @@
-# On-boarding of a new mine
+# Module I : Customer Relationship Management (CRM) | On-boarding of a new mine
 
 The on-boarding process of a new mine involves KYC (Know Your Customer) and due diligence processes before any transaction can take place, in order to comply with local and international regulations.
-MineSmart embeds a CRM component  where the KYC related documentation is stored.
+**MineSmart** embeds a CRM component  where the KYC related documentation is stored.
 
 Below are the links to the steps of the on-boarding process (**n.b. As per the 'CRM Workdrive' platform settings only Minexx collaborators can view the files below**).
 
@@ -16,10 +16,12 @@ Below are the links to the steps of the on-boarding process (**n.b. As per the '
 [Set up of safety equipment and training tracking for all miners](https://workdrive.zoho.eu/file/3liw1837338385a114046abb6d025c8a08b40)
 
 
-# Production 
+# Module II: Enterprise Resource Planning (ERP)  
+
+## Production 
 
 The production phase is where the digging, the washing, the filtering, drying, crushing and grading of raw minerals takes place. At each step of the process, the minerals are subjected to a system of geo-localisation and electronic identification. Each minerals' bag has a barcode tag attached to it which is mapped with the minerals and miners identifiers (ID cards / biometrics). This electronic geographic tracking of minerals and miners/diggers identifiers allows the avoidance of minerals located in conflict zones and compliance towards child labor regulations.
-Our MineSmart app is used by mine managers to record all production phases, to identify minerals specifications thanks to the 1D code technology embedded in the app.  
+**MineSmart** has an ERP module embedded to it that is used by mine managers to record all production phases, to identify minerals specifications thanks to the 1D code technology embedded in the app.  
 
 [User roles overview](https://tdrv.eu/T7Bcp2)
 
@@ -27,13 +29,13 @@ Our MineSmart app is used by mine managers to record all production phases, to i
 
 [Main identification data points](https://tdrv.eu/z5eOAX)
 
-# Purchase of minerals
+## Purchase of minerals
 
 The purchase of minerals phase relates to the payments processed towards to the participants to the production chain.
 
 [MineSmart payment suite](https://tdrv.eu/X3I7du)
 
-# Blockchain stamp creation
+## Blockchain stamp creation
 
 At each step of the minerals value chain a blockchain certificate is created to allows the tracing of every batch of minerals, mine sites, miners, payments and documentation related to it. This is achieved through the integration of MineSmart with Marco, an enterprise-grade suite of blockchain applications and middle-ware solutions.
 
