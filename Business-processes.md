@@ -1,4 +1,4 @@
-# Module I : Customer Relationship Management (CRM) | On-boarding of a new mine
+# Module I : Customer Relationship Management (CRM) | On-boarding of new mine sites
 
 The on-boarding process of a new mine involves KYC (Know Your Customer) and due diligence processes before any transaction can take place, in order to comply with local and international regulations.
 **MineSmart** embeds a CRM component  where the KYC related documentation is stored.
@@ -41,14 +41,19 @@ At each step of the minerals value chain a blockchain certificate is created to 
 
 Please refer to the <Code> section of this repository for more information regarding the [API integration logic](https://github.com/minexxtechnology/MineSmart/blob/master/Minexx%20API%20Integration%20Blockstamp.pdf).
 
-# Transport
+## Incidents management
+
+Incidents reported in MineSmart relate to physical or material hazards affecting miners or on-site installations. It also related to technical problems raised by different stakeholders during the value chain processes. 
 
 
+## Inventory
 
-# Export
 
+## Logistics
 
-# International Trade
+## Export
+
+## International Trade
 
 
 
