@@ -48,6 +48,7 @@ Incidents reported in MineSmart relate to physical or material hazards affecting
 
 ## Inventory
 
+MineSmart's Inventory feature allows Mine Managers to report the aggregate production at a miner's team level.
 
 ## Logistics
 
