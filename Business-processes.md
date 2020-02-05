@@ -48,13 +48,10 @@ Incidents reported in MineSmart relate to physical or material hazards affecting
 
 ## Inventory
 
-MineSmart's Inventory feature allows Mine Managers to report the aggregate production at a miner's team level.
+MineSmart's Inventory feature allows Mine Managers to provide a snapshot of the closing date's aggregate production at a miner's team level. As a reminder, every batch of minerals in stock is traceable since the initial digging stage through the export and international trade stages thanks to a system of bags' electronic tagging. All mining activities input and output data (miners, mine sites, quantity, grade, geolocalisation) is subjected to a blockchain stamp at each production phase. The corresponding hash stamp is accessible from the MineSmart frontend.
 
-## Logistics
 
-## Export
 
-## International Trade
 
 
 
