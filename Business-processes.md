@@ -50,6 +50,15 @@ Incidents reported in MineSmart relate to physical or material hazards affecting
 
 MineSmart's Inventory feature allows Mine Managers to provide a snapshot of the closing date's aggregate production at a miner's team level. As a reminder, every batch of minerals in stock is traceable since the initial digging stage through the export and international trade stages thanks to a system of bags' electronic tagging. All mining activities input and output data (miners, mine sites, quantity, grade, geolocalisation) is subjected to a blockchain stamp at each production phase. The corresponding hash stamp is accessible from the MineSmart frontend.
 
+## Trading
+
+The trading phase covers the activities taking place once the minerals are taken out of the mine site to be sold to local mineral comptoirs and then exported in the international markets.
+Mine managers have to comply with local and international regulations before minerals can be shipped to buyers. 
+MineSmart has a 'Tracking' feature that embeds the Transport, Export, International Trade workflows where mine managers record the documentation, fees and tax payments needed in the trading phase.
+
+The Smelters and Manufacturers views allows these specific stakeholders to access traceability information helping them to source their minerals in a responsible manner.
+
+
 
 
 
