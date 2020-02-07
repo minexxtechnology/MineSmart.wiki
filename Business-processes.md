@@ -1,7 +1,7 @@
 # Module I : Customer Relationship Management (CRM) | On-boarding of new mine sites
 
 The on-boarding process of a new mine involves KYC (Know Your Customer) and due diligence processes before any transaction can take place, in order to comply with local and international regulations.
-**MineSmart** embeds a CRM component  where the KYC related documentation is stored.
+**MineSmart** embeds a CRM component where KYC related documentation and steps are recorded.
 
 Below are the links to the steps of the on-boarding process (**n.b. As per the 'CRM Workdrive' platform settings only Minexx collaborators can view the files below**).
 
@@ -20,8 +20,8 @@ Below are the links to the steps of the on-boarding process (**n.b. As per the '
 
 ## Production 
 
-The production phase is where the digging, the washing, the filtering, drying, crushing and grading of raw minerals takes place. At each step of the process, the minerals are subjected to a system of geo-localisation and electronic identification. Each minerals' bag has a barcode tag attached to it which is mapped with the minerals and miners identifiers (ID cards / biometrics). This electronic geographic tracking of minerals and miners/diggers identifiers allows the avoidance of minerals located in conflict zones and compliance towards child labor regulations.
-**MineSmart** has an ERP module embedded to it that is used by mine managers to record all production phases, to identify minerals specifications thanks to the 1D code technology embedded in the app.  
+The production phase is where the digging, the washing, the filtering, the drying, the crushing and the grading of raw minerals take place. At each step of the process, the minerals are subjected to a system of geo-localisation and electronic identification. Each minerals' bag has a barcode tag attached to it that is mapped with the minerals tags and miners identifiers (ID cards / biometrics). This electronic geographic tracking of minerals and miners/diggers identifiers help the participants in the mining industry to avoid buying minerals located in conflict zones and also help them to comply with child labor regulations.
+**MineSmart** has an ERP module embedded to it that is used by mine managers to record all production phases, to identify minerals specifications thanks to the 1D code technology code readers used by mine managers on the mine sites.  
 
 [User roles overview](https://tdrv.eu/T7Bcp2)
 
@@ -31,13 +31,13 @@ The production phase is where the digging, the washing, the filtering, drying, c
 
 ## Purchase of minerals
 
-The purchase of minerals phase relates to the payments processed towards to the participants to the production chain.
+The purchase of minerals phase relates to the payments processed towards to the stakeholders of the production chain.
 
 [MineSmart payment suite](https://tdrv.eu/X3I7du)
 
 ## Blockchain stamp creation
 
-At each step of the minerals value chain a blockchain certificate is created to allows the tracing of every batch of minerals, mine sites, miners, payments and documentation related to it. This is achieved through the integration of MineSmart with Marco, an enterprise-grade suite of blockchain applications and middle-ware solutions.
+At each step of the minerals value chain, a blockchain certificate is created to allows the tracing of every batch of minerals, mine sites, miners, payments and documentation related to it. This is achieved through the integration of MineSmart with Marco, an enterprise-grade suite of blockchain applications and middle-ware solutions.
 
 Please refer to the <Code> section of this repository for more information regarding the [API integration logic](https://github.com/minexxtechnology/MineSmart/blob/master/Minexx%20API%20Integration%20Blockstamp.pdf).
 
@@ -48,13 +48,13 @@ Incidents reported in MineSmart relate to physical or material hazards affecting
 
 ## Inventory
 
-MineSmart's Inventory feature allows Mine Managers to provide a snapshot of the closing date's aggregate production at a miner's team level. As a reminder, every batch of minerals in stock is traceable since the initial digging stage through the export and international trade stages thanks to a system of bags' electronic tagging. All mining activities input and output data (miners, mine sites, quantity, grade, geolocalisation) is subjected to a blockchain stamp at each production phase. The corresponding hash stamp is accessible from the MineSmart frontend.
+MineSmart's Inventory feature allows Mine Managers to provide a snapshot of the closing date's aggregate production at a miner's team level. As a reminder, every batch of minerals in stock is traceable since the initial digging stage through the export and international trade stages thanks to a system of bags' electronic tagging. All mining activities input and output data (miners, mine sites, quantity, grade, geolocalisation) is subjected to a blockchain stamp and certification at each production phase. The corresponding hash stamp and certificate are accessible from the MineSmart frontend.
 
 ## Trading
 
-The trading phase covers the activities taking place once the minerals are taken out of the mine site to be sold to local mineral comptoirs and then exported in the international markets.
+The trading phase covers the activities taking place once the minerals are taken out of the mine site to be sold to local mineral comptoirs and exported in the international markets.
 Mine managers have to comply with local and international regulations before minerals can be shipped to buyers. 
-MineSmart has a 'Tracking' feature that embeds the Transport, Export, International Trade workflows where mine managers record the documentation, fees and tax payments needed in the trading phase.
+MineSmart has a 'Tracking' feature that embeds the Transport, Export, International Trade workflows where mine managers record the required documentation, fees and tax payments needed in the trading phase.
 
 The Smelters and Manufacturers views allows these specific stakeholders to access traceability information helping them to source their minerals in a responsible manner.
 
