@@ -16,3 +16,8 @@
 
 ![](https://i.ibb.co/ZNPn8PK/Support-activities.png)
 
+# Automation / Integration 
+
+![](https://i.ibb.co/zs0y6LZ/Automation.png)
+
+
