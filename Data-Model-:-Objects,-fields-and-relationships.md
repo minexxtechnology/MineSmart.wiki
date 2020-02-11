@@ -1,6 +1,12 @@
 # On-boarding and financing 
 
+## High level view 
+
 ![](https://i.ibb.co/d2pGmVM/Datamodel-onboarding-financing.png)
+
+## Fields and relationships
+
+![](https://i.ibb.co/QKgQRmC/Data-field-1-draft.png)
 
 # Supply chain
 
@@ -9,3 +15,4 @@
 # Support activities
 
 ![](https://i.ibb.co/ZNPn8PK/Support-activities.png)
+
