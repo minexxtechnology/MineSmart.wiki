@@ -35,6 +35,8 @@ The purchase of minerals phase relates to the payments processed towards to the 
 
 [MineSmart payment suite](https://tdrv.eu/X3I7du)
 
+![](https://i.ibb.co/CWcSW2m/Payments-high-level.png)
+
 ## Blockchain stamp creation
 
 At each step of the minerals value chain, a blockchain certificate is created to allows the tracing of every batch of minerals, mine sites, miners, payments and documentation related to it. This is achieved through the integration of MineSmart with Marco, an enterprise-grade suite of blockchain applications and middle-ware solutions.
